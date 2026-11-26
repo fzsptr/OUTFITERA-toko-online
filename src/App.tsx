@@ -5,7 +5,7 @@ import { Badge } from "./components/ui/badge";
 import { HomePage } from "./views/pages/HomePage";
 
 export default function App() {
-  const { cart, addToCart, removeFromCart, updateQuantity } =
+  const { cart, addToCart } =
     useCartController();
 
   return (
